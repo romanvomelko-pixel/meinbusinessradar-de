@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alle 6 Branchen-Musterberichte – Außen-Radar (25 €) &amp; Tiefen-Radar (50 €/Woche) | MeinBusinessRadar.de</title>
+  <meta name="description" content="6 ausführliche Muster-Berichte nach Branche: Handwerk &amp; Lokal, Online-Shops (Shopify, Shopware, Amazon, Etsy), Praxen (Jameda, Doctolib), Hotel/FeWo (Booking, Airbnb), Kfz (AutoScout24, Immowelt) &amp; Social Media." />
+  <link rel="canonical" href="https://meinbusinessradar.de/beispiele/" />
+  <style>
+  :root {
+    --navy: #07101f;
+    --navy-2: #0f1d35;
+    --ink: #0f172a;
+    --muted: #475569;
+    --line: #e2e8f0;
+    --bg: #f1f5f9;
+    --emerald: #10b981;
+    --emerald-dark: #047857;
+    --amber: #f59e0b;
+    --red: #ef4444;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: clip; max-width: 100%; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.58;
+    overflow-x: clip;
+    overflow-wrap: break-word;
+  }
+  h1, h2, h3, h4 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 80;
+    background: rgba(7, 16, 31, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding: 12px 16px;
+  }
+  .nav-in {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.08rem; }
+  .brand em { font-style: normal; color: #34d399; }
+  .nav-btns { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .nav-link { color: #cbd5e1; text-decoration: none; font-size: 0.88rem; font-weight: 600; }
+  .nav-link:hover { color: #fff; }
+  .nav-cta {
+    background: #10b981;
+    color: #042419;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 8px 14px;
+    border-radius: 9px;
+  }
+  .wrap { max-width: 1140px; margin: 24px auto; padding: 0 16px 64px; }
+  .hero-box {
+    background: linear-gradient(135deg, #07101f 0%, #132342 100%);
+    color: #fff;
+    border-radius: 20px;
+    padding: 28px 30px;
+    box-shadow: 0 16px 40px rgba(15,23,42,0.16);
+    margin-bottom: 24px;
+  }
+  .eyebrow {
+    display: inline-block;
+    background: rgba(16,185,129,0.18);
+    color: #6ee7b7;
+    border: 1px solid rgba(110,231,183,0.35);
+    font-size: 0.75rem;
+    font-weight: 800;
+    padding: 4px 11px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .hero-box h1 { margin: 12px 0 10px; font-size: clamp(1.38rem, 2.7vw, 2rem); line-height: 1.22; }
+  .hero-box p { margin: 0; color: #cbd5e1; font-size: 0.98rem; max-width: 880px; }
+  .plat-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
+  .chip-ok {
+    font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 7px;
+    background: rgba(16,185,129,0.16); border: 1px solid rgba(52,211,153,0.4); color: #a7f3d0;
+  }
+  .chip-outer {
+    font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 7px;
+    background: rgba(245,158,11,0.16); border: 1px solid rgba(251,191,36,0.42); color: #fde68a;
+  }
+  .honest-banner {
+    background: #fffbeb;
+    border: 1.5px solid #fcd34d;
+    color: #78350f;
+    border-radius: 14px;
+    padding: 14px 18px;
+    font-size: 0.9rem;
+    margin-bottom: 22px;
+  }
+  .compare-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    align-items: stretch;
+  }
+  .compare-grid > * { min-width: 0; }
+  @media (max-width: 920px) { .compare-grid { grid-template-columns: 1fr; } }
+  .col-aussen {
+    background: #fff;
+    border: 2px solid var(--line);
+    border-radius: 18px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 6px 20px rgba(15,23,42,0.04);
+  }
+  .col-tiefen {
+    background: linear-gradient(180deg, #07101f 0%, #0f1d35 100%);
+    color: #fff;
+    border: 2px solid #10b981;
+    border-radius: 18px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 14px 34px rgba(7,16,31,0.18);
+  }
+  .col-head { border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 16px; }
+  .col-tiefen .col-head { border-bottom-color: rgba(255,255,255,0.12); }
+  .pill-light {
+    display: inline-block; background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0;
+    font-size: 0.73rem; font-weight: 800; padding: 3px 9px; border-radius: 6px; text-transform: uppercase;
+  }
+  .pill-dark {
+    display: inline-block; background: rgba(16,185,129,0.2); color: #6ee7b7; border: 1px solid rgba(52,211,153,0.45);
+    font-size: 0.73rem; font-weight: 800; padding: 3px 9px; border-radius: 6px; text-transform: uppercase;
+  }
+  .col-head h2 { margin: 8px 0 4px; font-size: 1.16rem; }
+  .col-head p { margin: 0; font-size: 0.84rem; color: #64748b; }
+  .col-tiefen .col-head p { color: #94a3b8; }
+  .finding { margin-bottom: 16px; }
+  .tag-crit { display: inline-block; background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; font-size: 0.73rem; font-weight: 700; padding: 2px 8px; border-radius: 5px; }
+  .tag-warn { display: inline-block; background: #fffbeb; color: #b45309; border: 1px solid #fde68a; font-size: 0.73rem; font-weight: 700; padding: 2px 8px; border-radius: 5px; }
+  .finding h3 { margin: 6px 0 5px; font-size: 0.98rem; line-height: 1.34; }
+  .finding p { margin: 0 0 8px; font-size: 0.88rem; color: #334155; }
+  .rec-box {
+    background: #f8fafc; border-left: 4px solid #10b981; border-radius: 8px;
+    padding: 11px 13px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.79rem; white-space: pre-wrap; overflow-wrap: anywhere; color: #1e293b;
+  }
+  .priv-note {
+    background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.35); color: #fde68a;
+    border-radius: 10px; padding: 9px 12px; font-size: 0.79rem; font-weight: 600; margin-bottom: 14px;
+  }
+  .funnel-step {
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 12px; padding: 12px 14px; margin-bottom: 11px;
+  }
+  .funnel-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 0.85rem; font-weight: 700; color: #f8fafc; margin-bottom: 7px; }
+  .funnel-bar { display: flex; height: 10px; border-radius: 999px; overflow: hidden; background: rgba(255,255,255,0.1); margin-bottom: 7px; }
+  .bar-go { background: #10b981; height: 100%; }
+  .bar-drop { background: #ef4444; height: 100%; }
+  .funnel-stats { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 0.78rem; }
+  .stat-go { color: #6ee7b7; font-weight: 700; }
+  .stat-drop { color: #fca5a5; font-weight: 700; }
+  .deep-rec {
+    background: rgba(16,185,129,0.12); border-left: 3px solid #34d399; border-radius: 8px;
+    padding: 12px 14px; font-size: 0.84rem; color: #e2e8f0; margin-top: 12px;
+  }
+  .deep-rec strong { color: #6ee7b7; }
+  .cta-card {
+    background: #fff; border: 2px solid #cbd5e1; border-radius: 18px;
+    padding: 24px 26px; margin-top: 26px; box-shadow: 0 6px 20px rgba(15,23,42,0.05);
+  }
+  .cta-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+  .btn-green {
+    display: inline-block; background: #10b981; color: #042419; font-weight: 800;
+    text-decoration: none; padding: 13px 20px; border-radius: 11px; font-size: 0.93rem; text-align: center;
+  }
+  .btn-navy {
+    display: inline-block; background: #07101f; color: #fff; border: 1px solid #10b981; font-weight: 800;
+    text-decoration: none; padding: 13px 20px; border-radius: 11px; font-size: 0.93rem; text-align: center;
+  }
+  .other-nav { margin-top: 28px; }
+  .other-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .other-card {
+    background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 13px 15px;
+    text-decoration: none; color: var(--ink); display: block; transition: border-color 0.15s, transform 0.15s;
+  }
+  .other-card:hover { border-color: #10b981; transform: translateY(-1px); }
+  .other-card strong { display: block; font-size: 0.9rem; margin-bottom: 3px; }
+  .other-card span { display: block; font-size: 0.78rem; color: var(--muted); }
+  footer {
+    max-width: 1140px; margin: 0 auto; padding: 0 16px 44px; font-size: 0.8rem; color: #64748b;
+  }
+  footer a { color: #047857; text-decoration: none; font-weight: 600; margin-right: 14px; }
+  @media (max-width: 600px) {
+    .wrap { margin: 14px auto; padding: 0 12px 44px; }
+    .hero-box, .col-aussen, .col-tiefen, .cta-card { padding: 18px 15px; border-radius: 15px; }
+    .cta-btns a { width: 100%; }
+  }
+</style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand" href="../">MeinBusiness<em>Radar</em>.de</a>
+      <div class="nav-btns">
+        <a class="nav-link" href="../#einsatzbereiche">7 Außen-Module</a>
+        <a class="nav-link" href="../#tiefenradar">Plattform-Abgrenzung</a>
+        <a class="nav-cta" href="../?order=single_25#start">🌙 Radar ab 25 € starten</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero-box">
+      <span class="eyebrow">6 echte Branchen-Musterberichte · DE · AT · CH</span>
+      <h1>Wählen Sie Ihre Branche: Außen-Radar (25 €) &amp; Tiefen-Radar (50 €/Woche) im Vergleich</h1>
+      <p>Jeder Muster-Bericht hat seine eigene übersichtliche Seite – inklusive transparenter Kennzeichnung, auf welchen Plattformen der Tiefen-Radar per Lese-Schlüssel verfügbar ist und auf welchen geschlossenen Portalen ausschließlich unser Außen-Radar läuft.</p>
+    </div>
+
+    <div class="other-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;">
+      
+        <a class="other-card" href="handwerk-lokal.html" style="padding:20px;border-radius:16px;border-width:2px;">
+          <strong style="font-size:1.06rem;margin-bottom:6px;">🔧 1. Handwerk &amp; Lokale Betriebe</strong>
+          <span style="font-size:0.88rem;margin-bottom:8px;">Google Maps, Apple Karten, Bing/KI, WordPress/IONOS/Jimdo &amp; 1★-Schutz</span>
+          <div style="font-size:0.76rem;color:#047857;font-weight:700;">🔐 Außen + Tiefen: Google Maps Profil, WordPress / IONOS / STRATO / Jimdo / Wix, Google Search Console, Bing Webmaster</div>
+          <div style="margin-top:6px;font-size:0.76rem;color:#b45309;font-weight:700;">🌙 Nur Außen-Radar: Apple Karten, Gelbe Seiten &amp; 11880, Kleinanzeigen</div>
+          <div style="margin-top:12px;font-size:0.84rem;font-weight:800;color:#0f172a;">Vollständigen Muster-Bericht öffnen →</div>
+        </a>
+        <a class="other-card" href="onlineshop-amazon-etsy.html" style="padding:20px;border-radius:16px;border-width:2px;">
+          <strong style="font-size:1.06rem;margin-bottom:6px;">🛒 2. Online-Shops, Amazon &amp; Etsy</strong>
+          <span style="font-size:0.88rem;margin-bottom:8px;">Shopify, Shopware, WooCommerce, JTL, Amazon.de, Etsy, eBay &amp; Kaufland</span>
+          <div style="font-size:0.76rem;color:#047857;font-weight:700;">🔐 Außen + Tiefen: Shopify, Shopware, WooCommerce, JTL-Shop</div>
+          <div style="margin-top:6px;font-size:0.76rem;color:#b45309;font-weight:700;">🌙 Nur Außen-Radar: Kleinanzeigen Pro</div>
+          <div style="margin-top:12px;font-size:0.84rem;font-weight:800;color:#0f172a;">Vollständigen Muster-Bericht öffnen →</div>
+        </a>
+        <a class="other-card" href="praxis-aerzte-jameda.html" style="padding:20px;border-radius:16px;border-width:2px;">
+          <strong style="font-size:1.06rem;margin-bottom:6px;">🏥 3. Praxis, Jameda &amp; Doctolib</strong>
+          <span style="font-size:0.88rem;margin-bottom:8px;">Arztpraxen, Zahnärzte, Therapeuten, Heilpraktiker &amp; Pflegedienste</span>
+          <div style="font-size:0.76rem;color:#047857;font-weight:700;">🔐 Außen + Tiefen: Eigene Praxis-Website (WordPress / IONOS / Wix), Google Maps Unternehmensprofil, Google Search Console</div>
+          <div style="margin-top:6px;font-size:0.76rem;color:#b45309;font-weight:700;">🌙 Nur Außen-Radar: Jameda, Doctolib, Apple Karten</div>
+          <div style="margin-top:12px;font-size:0.84rem;font-weight:800;color:#0f172a;">Vollständigen Muster-Bericht öffnen →</div>
+        </a>
+        <a class="other-card" href="hotel-fewo-gastro.html" style="padding:20px;border-radius:16px;border-width:2px;">
+          <strong style="font-size:1.06rem;margin-bottom:6px;">🏨 4. Hotel, FeWo &amp; Gastronomie</strong>
+          <span style="font-size:0.88rem;margin-bottom:8px;">Booking.com, Airbnb, Ferienwohnungen, Pensionen, Restaurants &amp; Catering</span>
+          <div style="font-size:0.76rem;color:#047857;font-weight:700;">🔐 Außen + Tiefen: Eigene Haus-/Gastro-Website, Google Maps / Unternehmensprofil, Google Search Console</div>
+          <div style="margin-top:6px;font-size:0.76rem;color:#b45309;font-weight:700;">🌙 Nur Außen-Radar: Booking.com, Airbnb, Apple Karten</div>
+          <div style="margin-top:12px;font-size:0.84rem;font-weight:800;color:#0f172a;">Vollständigen Muster-Bericht öffnen →</div>
+        </a>
+        <a class="other-card" href="autohaus-kfz-immowelt.html" style="padding:20px;border-radius:16px;border-width:2px;">
+          <strong style="font-size:1.06rem;margin-bottom:6px;">🚗 5. Kfz, AutoScout24 &amp; Immowelt</strong>
+          <span style="font-size:0.88rem;margin-bottom:8px;">Kfz-Werkstätten, Autohäuser, Kfz-Gutachter, Fahrschulen &amp; Immobilienmakler</span>
+          <div style="font-size:0.76rem;color:#047857;font-weight:700;">🔐 Außen + Tiefen: Eigene Firmenwebsite (WordPress / IONOS / Webflow), Google Maps Unternehmensprofil, Google Search Console</div>
+          <div style="margin-top:6px;font-size:0.76rem;color:#b45309;font-weight:700;">🌙 Nur Außen-Radar: AutoScout24, Immowelt, Kleinanzeigen, ProvenExpert</div>
+          <div style="margin-top:12px;font-size:0.84rem;font-weight:800;color:#0f172a;">Vollständigen Muster-Bericht öffnen →</div>
+        </a>
+        <a class="other-card" href="social-youtube-pinterest.html" style="padding:20px;border-radius:16px;border-width:2px;">
+          <strong style="font-size:1.06rem;margin-bottom:6px;">📱 6. YouTube, Pinterest &amp; Social</strong>
+          <span style="font-size:0.88rem;margin-bottom:8px;">YouTube, Pinterest, Instagram, TikTok, Coaches, Studios &amp; Marken</span>
+          <div style="font-size:0.76rem;color:#047857;font-weight:700;">🔐 Außen + Tiefen: Eigene Ziel-Website / Landingpage, YouTube Analytics API, Pinterest Business API, Instagram Business API</div>
+          <div style="margin-top:6px;font-size:0.76rem;color:#b45309;font-weight:700;">🌙 Nur Außen-Radar: TikTok</div>
+          <div style="margin-top:12px;font-size:0.84rem;font-weight:800;color:#0f172a;">Vollständigen Muster-Bericht öffnen →</div>
+        </a>
+    </div>
+
+    <div class="cta-card">
+      <h2 style="margin:0 0 6px;font-size:1.18rem;">Ihre Branche oder Plattform ist dabei?</h2>
+      <p style="margin:0;font-size:0.92rem;color:#334155;">Starten Sie mit einem einmaligen Nacht-Durchlauf für 25 € zzgl. MwSt. (100 % ohne Passwörter) – Zahlung bis 20:30 Uhr, fertiger Bericht morgen ab 08:00 Uhr in Ihrem Postfach.</p>
+      <div class="cta-btns">
+        <a class="btn-green" href="../?order=single_25#start">🌙 Einmaligen Nacht-Scan (25 €) buchen →</a>
+        <a class="btn-navy" href="../#tiefenradar">🔐 Unterstützte Tiefen-Radar-Plattformen prüfen →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <a href="../">← Zur Startseite MeinBusinessRadar.de</a>
+    <a href="../impressum.html">Impressum</a>
+    <a href="../datenschutz.html">Datenschutz (0 Cookies)</a>
+    <div style="margin-top:8px;">© 2026 MeinBusinessRadar.de · Inhaber: Roman Viktorovic Omelko, Köln.</div>
+  </footer>
+  <script src="../api_config.js"></script>
+</body>
+</html>

@@ -3,34 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex, nofollow" />
-  <title>Muster-Berichte werden geladen … | MeinBusinessRadar.de</title>
-  <script src="../../../api_config.js"></script>
-</head>
-<body style="margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f1f5f9;color:#0f172a;display:grid;place-items:center;min-height:100vh;">
-  <div id="ldr" style="text-align:center;padding:24px;">
-    <div style="font-weight:700;font-size:1.05rem;">Muster-Berichte werden geladen …</div>
-  </div>
+  <meta name="robots" content="noindex, follow" />
+  <title>Weiterleitung zu den Muster-Berichten | MeinBusinessRadar.de</title>
   <script>
-    (async () => {
-      const targetHash = location.hash || "";
-      const base = (window.MBR_API_BASE || "").replace(/\/$/, "");
-      try {
-        const r = await fetch(base + "/api/mbr-report/DEMO", { cache: "no-store" });
-        const html = await r.text();
-        document.open();
-        document.write(html);
-        document.close();
-        if (targetHash) {
-          setTimeout(() => {
-            const el = document.querySelector(targetHash);
-            if (el) el.scrollIntoView({ behavior: "smooth" });
-          }, 80);
-        }
-      } catch (_) {
-        if (base) location.replace(base + "/api/mbr-report/DEMO" + targetHash);
-      }
+    (function () {
+      const h = (location.hash || "").toLowerCase();
+      let dest = "../../../beispiele/";
+      if (h.includes("lokal")) dest = "../../../beispiele/handwerk-lokal.html";
+      else if (h.includes("shop")) dest = "../../../beispiele/onlineshop-amazon-etsy.html";
+      else if (h.includes("social")) dest = "../../../beispiele/social-youtube-pinterest.html";
+      location.replace(dest);
     })();
   </script>
+</head>
+<body style="font-family:sans-serif;padding:24px;">
+  <a href="../../../beispiele/">Zu allen 6 Branchen-Musterberichten →</a>
 </body>
 </html>

@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://meinbusinessradar.de/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://meinbusinessradar.de/</loc><priority>1.0</priority></url>
+  <url><loc>https://meinbusinessradar.de/beispiele/</loc><priority>0.9</priority></url>
+  <url><loc>https://meinbusinessradar.de/beispiele/handwerk-lokal.html</loc><priority>0.85</priority></url>
+  <url><loc>https://meinbusinessradar.de/beispiele/onlineshop-amazon-etsy.html</loc><priority>0.85</priority></url>
+  <url><loc>https://meinbusinessradar.de/beispiele/praxis-aerzte-jameda.html</loc><priority>0.85</priority></url>
+  <url><loc>https://meinbusinessradar.de/beispiele/hotel-fewo-gastro.html</loc><priority>0.85</priority></url>
+  <url><loc>https://meinbusinessradar.de/beispiele/autohaus-kfz-immowelt.html</loc><priority>0.85</priority></url>
+  <url><loc>https://meinbusinessradar.de/beispiele/social-youtube-pinterest.html</loc><priority>0.85</priority></url>
+  <url><loc>https://meinbusinessradar.de/impressum.html</loc><priority>0.3</priority></url>
+  <url><loc>https://meinbusinessradar.de/datenschutz.html</loc><priority>0.3</priority></url>
 </urlset>
