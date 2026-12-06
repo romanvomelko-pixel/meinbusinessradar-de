@@ -1116,7 +1116,8 @@
             <a class="branch-chip" href="beispiele/praxis-aerzte-jameda.html" onclick="trackClick('sample_praxis')">🏥 4. Praxis, Jameda &amp; Doctolib</a>
             <a class="branch-chip" href="beispiele/hotel-fewo-gastro.html" onclick="trackClick('sample_hotel')">🏨 5. Hotel, FeWo &amp; Booking/Airbnb</a>
             <a class="branch-chip" href="beispiele/autohaus-kfz-immowelt.html" onclick="trackClick('sample_kfz')">🚗 6. Kfz, AutoScout24 &amp; Immowelt</a>
-            <a class="branch-chip" href="beispiele/" style="border-color:rgba(52,211,153,0.45);color:#6ee7b7;" onclick="trackClick('sample_all')">Alle 6 Übersichten →</a>
+            <a class="branch-chip" href="beispiele/bewertung-1stern.html" style="border-color:rgba(251,191,36,0.55);background:rgba(251,191,36,0.12);color:#fde047;" onclick="trackClick('sample_1stern')">🛡️ 7. Unfaire 1★-Bewertung + Meldetext</a>
+            <a class="branch-chip" href="beispiele/" style="border-color:rgba(52,211,153,0.45);color:#6ee7b7;" onclick="trackClick('sample_all')">Alle 7 Übersichten →</a>
           </div>
 
           <button type="button" class="scan-btn" onclick="openOrderModal('single_25')">🌙 Eigenen Nacht-Durchlauf für 25 € starten →</button>
@@ -1582,6 +1583,7 @@
     const SITE_ID = "meinbusinessradar";
     const apiUrl = (p) => ((window.MBR_API_BASE || "").replace(/\/$/, "")) + p;
     const SESS_ID = window.MBR_SESS_ID || ("mbr_" + Math.random().toString(36).slice(2, 10));
+    const URL_PARAMS = new URLSearchParams(window.location.search);
     const SRC_TAG = window.MBR_SRC_TAG || "";
     const trackEvent = window.mbrTrackEvent || function () {};
     const trackClick = window.trackClick || function () {};

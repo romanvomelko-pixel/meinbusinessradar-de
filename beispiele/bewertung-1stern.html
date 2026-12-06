@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muster-Bericht 1★-Bewertung prüfen + Meldetext &amp; Google Maps Check | MeinBusinessRadar.de</title>
+  <meta name="description" content="Muster-Bericht zur sachlichen Richtlinien-Prüfung unfairer 1-Stern-Bewertungen auf Google Maps, Jameda, ProvenExpert &amp; Booking inkl. fertigem Meldetext und kompletter Sichtbarkeits-Analyse für 25 € einmalig." />
+  <link rel="canonical" href="https://meinbusinessradar.de/beispiele/bewertung-1stern.html" />
+  <style>
+  :root {
+    --navy: #07101f; --navy-2: #0f1d35; --ink: #0f172a; --muted: #475569;
+    --line: #e2e8f0; --bg: #f1f5f9; --emerald: #10b981; --emerald-dark: #047857;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: clip; max-width: 100%; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.58; overflow-x: clip; overflow-wrap: break-word; }
+  .nav { position: sticky; top: 0; z-index: 80; background: rgba(7, 16, 31, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.1); padding: 12px 16px; }
+  .nav-in { max-width: 1140px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .brand { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.08rem; }
+  .brand em { font-style: normal; color: #34d399; }
+  .nav-btns { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .nav-link { color: #cbd5e1; text-decoration: none; font-size: 0.88rem; font-weight: 600; }
+  .nav-cta { background: #10b981; color: #042419; text-decoration: none; font-weight: 800; font-size: 0.85rem; padding: 8px 14px; border-radius: 9px; }
+  .wrap { max-width: 1140px; margin: 24px auto; padding: 0 16px 64px; }
+  .hero-box { background: linear-gradient(135deg, #07101f 0%, #132342 100%); color: #fff; border-radius: 20px; padding: 28px 30px; box-shadow: 0 16px 40px rgba(15,23,42,0.16); margin-bottom: 24px; }
+  .eyebrow { display: inline-block; background: rgba(251,191,36,0.18); color: #fde047; border: 1px solid rgba(253,224,71,0.4); font-size: 0.75rem; font-weight: 800; padding: 4px 11px; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.04em; }
+  .hero-box h1 { margin: 12px 0 10px; font-size: clamp(1.38rem, 2.7vw, 2rem); line-height: 1.22; }
+  .hero-box p { margin: 0; color: #cbd5e1; font-size: 0.98rem; max-width: 880px; }
+  .plat-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
+  .chip-ok { font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 7px; background: rgba(16,185,129,0.16); border: 1px solid rgba(52,211,153,0.4); color: #a7f3d0; }
+  .chip-outer { font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 7px; background: rgba(245,158,11,0.16); border: 1px solid rgba(251,191,36,0.42); color: #fde68a; }
+  .honest-banner { background: #fffbeb; border: 1.5px solid #fcd34d; color: #78350f; border-radius: 14px; padding: 14px 18px; font-size: 0.9rem; margin-bottom: 22px; }
+  .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: stretch; }
+  .compare-grid > * { min-width: 0; }
+  @media (max-width: 920px) { .compare-grid { grid-template-columns: 1fr; } }
+  .col-aussen { background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 6px 20px rgba(15,23,42,0.04); }
+  .col-tiefen { background: linear-gradient(180deg, #07101f 0%, #0f1d35 100%); color: #fff; border: 2px solid #10b981; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 14px 34px rgba(7,16,31,0.18); }
+  .col-head { border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 16px; }
+  .col-tiefen .col-head { border-bottom-color: rgba(255,255,255,0.12); }
+  .pill-light { display: inline-block; background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; font-size: 0.73rem; font-weight: 800; padding: 3px 9px; border-radius: 6px; text-transform: uppercase; }
+  .pill-dark { display: inline-block; background: rgba(16,185,129,0.2); color: #6ee7b7; border: 1px solid rgba(52,211,153,0.45); font-size: 0.73rem; font-weight: 800; padding: 3px 9px; border-radius: 6px; text-transform: uppercase; }
+  .col-head h2 { margin: 8px 0 4px; font-size: 1.16rem; }
+  .col-head p { margin: 0; font-size: 0.84rem; color: #64748b; }
+  .col-tiefen .col-head p { color: #94a3b8; }
+  .finding { margin-bottom: 16px; }
+  .tag-crit { display: inline-block; background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; font-size: 0.73rem; font-weight: 700; padding: 2px 8px; border-radius: 5px; }
+  .tag-warn { display: inline-block; background: #fffbeb; color: #b45309; border: 1px solid #fde68a; font-size: 0.73rem; font-weight: 700; padding: 2px 8px; border-radius: 5px; }
+  .finding h3 { margin: 6px 0 5px; font-size: 0.98rem; line-height: 1.34; }
+  .finding p { margin: 0 0 8px; font-size: 0.88rem; color: #334155; }
+  .rec-box { background: #f8fafc; border-left: 4px solid #10b981; border-radius: 8px; padding: 11px 13px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.79rem; white-space: pre-wrap; overflow-wrap: anywhere; color: #1e293b; }
+  .priv-note { background: rgba(251,191,36,0.13); border: 1px solid rgba(251,191,36,0.35); color: #fde68a; border-radius: 10px; padding: 9px 12px; font-size: 0.79rem; font-weight: 600; margin-bottom: 14px; }
+  .funnel-step { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 12px 14px; margin-bottom: 11px; font-size: 0.86rem; color: #e2e8f0; }
+  .funnel-step strong { color: #6ee7b7; display: block; margin-bottom: 4px; }
+  .deep-rec { background: rgba(16,185,129,0.12); border-left: 3px solid #34d399; border-radius: 8px; padding: 12px 14px; font-size: 0.84rem; color: #e2e8f0; margin-top: 12px; }
+  .deep-rec strong { color: #6ee7b7; }
+  .cta-card { background: #fff; border: 2px solid #cbd5e1; border-radius: 18px; padding: 24px 26px; margin-top: 26px; box-shadow: 0 6px 20px rgba(15,23,42,0.05); }
+  .cta-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+  .btn-green { display: inline-block; background: #10b981; color: #042419; font-weight: 800; text-decoration: none; padding: 13px 20px; border-radius: 11px; font-size: 0.93rem; text-align: center; }
+  .btn-navy { display: inline-block; background: #07101f; color: #fff; border: 1px solid #10b981; font-weight: 800; text-decoration: none; padding: 13px 20px; border-radius: 11px; font-size: 0.93rem; text-align: center; }
+  footer { max-width: 1140px; margin: 0 auto; padding: 0 16px 44px; font-size: 0.8rem; color: #64748b; }
+  footer a { color: #047857; text-decoration: none; font-weight: 600; margin-right: 14px; }
+  @media (max-width: 600px) { .wrap { margin: 14px auto; padding: 0 12px 44px; } .hero-box, .col-aussen, .col-tiefen, .cta-card { padding: 18px 15px; border-radius: 15px; } .cta-btns a { width: 100%; } }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand" href="../">MeinBusiness<em>Radar</em>.de</a>
+      <div class="nav-btns">
+        <a class="nav-link" href="./">Alle Muster-Berichte</a>
+        <a class="nav-link" href="../#preise">Preise (25 €)</a>
+        <a class="nav-cta" href="../?order=single_25#start">🌙 1★-Check für 25 € starten</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero-box">
+      <span class="eyebrow">Muster-Bericht #7 · 1★-Bewertungs-Prüfung &amp; Meldetext ohne Abo (25 € einmalig)</span>
+      <h1>🛡️ Unfaire 1-Stern-Bewertung bei Google Maps, Jameda oder Booking?</h1>
+      <p>Bevor Sie 250 € bis 400 € für pauschale Kanzlei-Pakete ausgeben: Wir prüfen die betreffende Rezension + Ihr gesamtes Google-Profil und Ihre Website über Nacht für einmalig 25 € Festpreis (100 % ohne Passwörter) und liefern bis 08:00 Uhr morgens eine sachliche Richtlinien-Einordnung samt fertigem Meldetext.</p>
+      <div class="plat-row">
+        <span class="chip-ok">✓ Google Unternehmensprofil (Maps)</span>
+        <span class="chip-ok">✓ Inkl. kompletter Website- &amp; Maps-Analyse</span>
+        <span class="chip-outer">🌙 Jameda · ProvenExpert · Booking (Außen-Prüfung)</span>
+        <span class="chip-outer">🌙 100 % ohne Passwörter &amp; ohne Kontozugang</span>
+      </div>
+    </div>
+
+    <div class="honest-banner">
+      <strong>⚖️ Transparenz-Hinweis: Unabhängige Sichtbarkeits- &amp; Plattform-Richtlinien-Analyse inkl. Informationsaufbereitung für Gewerbe, Praxen &amp; Selbstständige (B2B) – keine Rechtsberatung. Die Einreichung erfolgt durch Sie direkt über das offizielle Plattform-Formular.</strong>
+    </div>
+
+    <div class="compare-grid">
+      <section class="col-aussen">
+        <div>
+          <div class="col-head">
+            <span class="pill-light">🌙 Einmal-Paket · 25 € Festpreis (Kein Abo)</span>
+            <h2>Was Sie morgen ab 08:00 Uhr im Bericht erhalten</h2>
+            <p>Über-Nacht-Prüfung ohne Passwort · Richtlinien-Abgleich + Melde-Vorlage + Sichtbarkeits-Check</p>
+          </div>
+
+          <div class="finding">
+            <span class="tag-crit">1. Sachliche Richtlinien-Einordnung der 1★-Rezension</span>
+            <h3>Abgleich mit den offiziellen Google-Richtlinien („Täuschung / Kein Kundenbezug / Interessenskonflikt“)</h3>
+            <p>Wir prüfen öffentlich sichtbare Indizien des Bewerter-Profils, Zeitstempel, Wortlaut und fehlenden Leistungsbezug.</p>
+            <div class="rec-box">Ergebnis im Muster-Bericht:
+• Richtlinien-Kategorie: „Inhalte, die nicht auf einer tatsächlichen Erfahrung basieren“ (fehlender Geschäfts- / Patientenkontakt)
+• Empfohlener Meldeweg: Offizielles Google-Tool zur Verwaltung von Rezensionen (Schritt-für-Schritt-Klickpfad beiliegend)</div>
+          </div>
+
+          <div class="finding">
+            <span class="tag-warn">2. Fertig formulierter Meldetext + neutrale Inhaber-Antwort</span>
+            <h3>Sauberer, sachlicher Text zum direkten Kopieren – ohne emotionale Eskalation</h3>
+            <p>Sie erhalten sowohl die sachliche Begründung für das Prüfteam als auch – falls Sie vorab öffentlich reagieren möchten – eine souveräne Kurz-Antwort.</p>
+            <div class="rec-box">Auszug Melde-Vorlage:
+„Sehr geehrtes Prüfteam, zu dem angezeigten Profilnamen liegt in unserem Betrieb keinerlei Kundenkontakt, Termin, Angebot oder Auftrag vor. Da die Bewertung keine tatsächliche Erfahrung widerspiegelt, bitten wir um Prüfung gemäß den Richtlinien zu unzulässigen Inhalten ...“</div>
+          </div>
+
+          <div class="finding">
+            <span class="tag-warn">3. Komplette Google-Maps- &amp; Website-Analyse inklusive</span>
+            <h3>Gleichzeitig sehen Sie, wie Sie neue echte 5★-Stimmen &amp; lokale Anfragen gewinnen</h3>
+            <p>Im selben 25-€-Bericht prüfen wir Ihre Nebenkategorien, Apple Karten, Handy-Ladezeit und Ihren Top-3-Mitbewerber-Abstand.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="col-tiefen">
+        <div>
+          <div class="col-head">
+            <span class="pill-dark">🔔 Optional · Laufender 1★-Wächter (ab 25 €/Woche)</span>
+            <h2>Frühwarnung über Nacht + laufender Sichtbarkeits-Radar</h2>
+            <p>Monatlich kündbar · Kein Jahresvertrag · Optionaler Tiefen-Radar (50 €/Wo.) für Ihre Website</p>
+          </div>
+          <div class="priv-note">🛡️ 100 % eigener geschlossener Server – 0 % Weitergabe Ihrer Geschäftsdaten an fremde Cloud-KIs</div>
+
+          <div class="funnel-step">
+            <strong>⚡ Sofort-Erkennung neuer kritischer Rezensionen</strong>
+            Sobald auf Google Maps oder wichtigen Branchenportalen eine neue 1★- oder 2★-Bewertung erscheint, bereitet unser Wochen-Radar automatisch die sachliche Richtlinien-Einordnung und Antwort-Vorlage vor.
+          </div>
+          <div class="funnel-step">
+            <strong>📊 Mitbewerber-Bewertungs- &amp; Ranking-Vergleich</strong>
+            Sie sehen jede Woche schwarz auf weiß, wie viele neue Bewertungen Ihre Top-3-Mitbewerber vor Ort sammeln und auf welchen Plätzen Ihr Betrieb steht.
+          </div>
+          <div class="funnel-step">
+            <strong>🌐 Optional: Tiefen-Radar (50 €/Woche) für Ihre eigene Website</strong>
+            Mit unserem 0-Cookie-Sensor sehen Sie zusätzlich, an welcher Stelle Besucher auf Ihrer Website vor der Kontaktaufnahme abbrechen.
+          </div>
+        </div>
+        <div class="deep-rec">
+          <strong>💡 Unser Rat zum Start:</strong><br />
+          Buchen Sie zuerst ganz in Ruhe den <strong>einmaligen Nacht-Durchlauf für 25 € Festpreis (kein Abo!)</strong>. Zahlung bis 20:30 Uhr → morgen früh ab 08:00 Uhr haben Sie Ihren kompletten Prüfbericht samt Melde-Vorlage im E-Mail-Postfach.
+        </div>
+      </section>
+    </div>
+
+    <div class="cta-card">
+      <h2 style="margin:0 0 6px;font-size:1.18rem;">Jetzt 1★-Bewertung &amp; Sichtbarkeit über Nacht prüfen lassen (25 € einmalig)</h2>
+      <p style="margin:0;font-size:0.92rem;color:#334155;">
+        Einfach Firmenname + Stadt eingeben (gerne im Notizfeld kurz den Namen des 1★-Bewerters nennen) – kein Passwort nötig, ordentliche B2B-Rechnung inklusive.
+      </p>
+      <div class="cta-btns">
+        <a class="btn-green" href="../?order=single_25#start">🌙 Einmalige 25-€-Prüfung inkl. Meldetext starten →</a>
+        <a class="btn-navy" href="./">📄 Alle weiteren Branchen-Musterberichte ansehen →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <a href="../">← Zur Startseite MeinBusinessRadar.de</a>
+    <a href="./">Alle Muster-Berichte</a>
+    <a href="../impressum.html">Impressum</a>
+    <a href="../datenschutz.html">Datenschutz (0 Cookies)</a>
+    <div style="margin-top:8px;">© 2026 MeinBusinessRadar.de · Alle Preise netto zzgl. 19 % gesetzl. MwSt. für Gewerbe, Händler &amp; Selbstständige (§ 14 BGB).</div>
+  </footer>
+  <script src="../api_config.js"></script>
+  <script src="../mbr_sensor.js"></script>
+</body>
+</html>
