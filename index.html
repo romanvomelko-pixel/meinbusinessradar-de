@@ -453,6 +453,47 @@
       font-weight: 700;
     }
 
+    .sample-links {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .sample-card-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-decoration: none;
+      background: rgba(7, 16, 31, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: #fff;
+      transition: border-color 0.15s, background 0.15s, transform 0.15s;
+    }
+    .sample-card-link:hover {
+      border-color: #34d399;
+      background: rgba(16, 185, 129, 0.14);
+      transform: translateY(-1px);
+    }
+    .sample-card-link strong {
+      display: block;
+      font-size: 0.94rem;
+      color: #fff;
+      margin-bottom: 2px;
+    }
+    .sample-card-link span {
+      display: block;
+      font-size: 0.79rem;
+      color: #94a3b8;
+    }
+    .sample-arrow {
+      flex-shrink: 0;
+      color: #34d399;
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+
     /* Sections */
     section.block { padding: 76px 0; }
     section.block-alt { padding: 76px 0; background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -992,35 +1033,44 @@
           </div>
         </div>
 
-        <!-- LIVE 2-MINUTE PREVIEW SCANNER -->
+        <!-- LIVE INDUSTRY SAMPLE REPORTS & DIRECT START -->
         <div class="scanner-card" id="vorschau">
           <div class="scanner-head">
-            <h2>Kostenlose 2-Minuten-Vorschau</h2>
-            <span class="free-tag">0 € · Ohne Anmeldung</span>
+            <h2>Echte Muster-Berichte nach Branche</h2>
+            <span class="free-tag">🇩🇪 Deutschlandweit · AT · CH</span>
           </div>
           <p class="scanner-sub">
-            Testen Sie live, wie unser Außen-Radar arbeitet: Sie sehen sofort <strong>1 echten Befund offen</strong> (plus 2 gesperrte Tiefen-Befunde für den Nacht-Lauf).
+            Sehen Sie vorab schwarz auf weiß, wie unsere Berichte aussehen – <strong>Außen-Radar (25 €)</strong> und <strong>Tiefen-Radar mit echtem Wochen-Klickverlauf (50 €/Woche)</strong> direkt nebeneinander:
           </p>
-          <form onsubmit="runPreviewScan(event)">
-            <label class="field-lbl" for="scanTarget">Ihre Website, Shop-/Profil-Link ODER Firmenname + Stadt</label>
-            <input id="scanTarget" class="input-dark" type="text" placeholder="z. B. maler-koeln.de oder Kosmetikstudio Glanz Bonn" required />
 
-            <label class="field-lbl" for="scanFocus">Haupt-Einsatzbereich wählen (7 passwortfreie Außen-Module)</label>
-            <select id="scanFocus" class="select-dark">
-              <option value="local_maps">📍 1. Google Maps &amp; Lokale Kundengewinnung</option>
-              <option value="website_ki">🌐 2. Website-Technik &amp; KI-Sichtbarkeit (ChatGPT)</option>
-              <option value="reviews_1star">🛡️ 3. Unfaire 1★-Bewertungen &amp; Ruf-Schutz</option>
-              <option value="marketplaces_shops">🛒 4. Marktplatz &amp; Shop (Kleinanzeigen, Etsy, Shopify)</option>
-              <option value="pinterest_content">📌 5. Pinterest-, YouTube- &amp; Content-Reichweite</option>
-              <option value="competitors">🔭 6. Konkurrenz-, Preis- &amp; Angebots-Vergleich</option>
-              <option value="trust_compliance">⚖️ 7. Pflichtangaben- &amp; Vertrauens-Radar (Außen-Check)</option>
-            </select>
+          <div class="sample-links">
+            <a class="sample-card-link" href="api/mbr-report/DEMO/#beispiel-lokal" target="_blank" rel="noopener" onclick="trackClick('sample_lokal')">
+              <div>
+                <strong>🔧 1. Lokaler Betrieb, Handwerk &amp; Praxis</strong>
+                <span>Jede Stadt in DE/AT/CH · Google Maps, 1★-Abwehr &amp; Formular-Klicks</span>
+              </div>
+              <span class="sample-arrow">→</span>
+            </a>
 
-            <button id="scanSubmitBtn" type="submit" class="scan-btn">🔍 Jetzt kostenlos von außen prüfen</button>
-          </form>
-          <div class="scan-note">100 % passiv &amp; sicher von außen · Kein Passwort · Keine Werbe-Speicherung</div>
+            <a class="sample-card-link" href="api/mbr-report/DEMO/#beispiel-social" target="_blank" rel="noopener" onclick="trackClick('sample_social')">
+              <div>
+                <strong>📱 2. Social Media, Instagram, Pinterest &amp; YouTube</strong>
+                <span>Such-Keywords, Profil-Brücke &amp; wohin Follower nach dem Klick verschwinden</span>
+              </div>
+              <span class="sample-arrow">→</span>
+            </a>
 
-          <div id="previewResult" class="preview-result"></div>
+            <a class="sample-card-link" href="api/mbr-report/DEMO/#beispiel-shop" target="_blank" rel="noopener" onclick="trackClick('sample_shop')">
+              <div>
+                <strong>🛒 3. Online-Shop (Shopify, WooCommerce &amp; Etsy)</strong>
+                <span>Google/KI-Produktsuche, Kaufsignale &amp; abgebrochene Warenkörbe</span>
+              </div>
+              <span class="sample-arrow">→</span>
+            </a>
+          </div>
+
+          <button type="button" class="scan-btn" onclick="openOrderModal('single_25')">🌙 Eigenen Nacht-Durchlauf für 25 € starten →</button>
+          <div class="scan-note">Zahlung bis 20:30 Uhr → Ihr fertiger Bericht liegt morgen ab 08:00 Uhr im Postfach · 0 Passwörter</div>
         </div>
       </div>
     </section>
@@ -1340,18 +1390,18 @@
 
         <div class="form-row form-row-2col">
           <div>
-            <label for="ordCity">Stadt / Region</label>
-            <input id="ordCity" type="text" placeholder="z. B. Köln" />
+            <label for="ordCity">Stadt / Region (Deutschlandweit · AT · CH)</label>
+            <input id="ordCity" type="text" placeholder="z. B. München, Hamburg, Berlin oder Ihr Ort" />
           </div>
           <div>
-            <label for="ordUrl">Website / Profil-Link (falls vorhanden)</label>
-            <input id="ordUrl" type="text" placeholder="z. B. firma.de / Etsy / Maps" />
+            <label for="ordUrl">Website / Shop- / Profil-Link (falls vorhanden)</label>
+            <input id="ordUrl" type="text" placeholder="z. B. firma.de / Shop / Instagram / Maps" />
           </div>
         </div>
 
         <div class="form-row">
           <label for="ordAddress">Rechnungsanschrift der Firma (Straße, PLZ, Ort – für Ihre Vorsteuer-Rechnung)</label>
-          <input id="ordAddress" type="text" placeholder="z. B. Musterstraße 12, 50667 Köln" />
+          <input id="ordAddress" type="text" placeholder="z. B. Musterstraße 12, 10115 Berlin" />
         </div>
 
         <div class="form-row form-row-2col">
