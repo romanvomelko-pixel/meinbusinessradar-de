@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Muster-Bericht wird geladen … | MeinBusinessRadar.de</title>
+  <script src="../../../api_config.js"></script>
+</head>
+<body style="margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f1f5f9;color:#0f172a;display:grid;place-items:center;min-height:100vh;">
+  <div id="ldr" style="text-align:center;padding:24px;">
+    <div style="font-weight:700;font-size:1.05rem;">Muster-Bericht wird geladen …</div>
+  </div>
+  <script>
+    (async () => {
+      const base = (window.MBR_API_BASE || "").replace(/\/$/, "");
+      try {
+        const r = await fetch(base + "/api/mbr-report/DEMO", { cache: "no-store" });
+        const html = await r.text();
+        document.open();
+        document.write(html);
+        document.close();
+      } catch (_) {
+        if (base) location.replace(base + "/api/mbr-report/DEMO");
+      }
+    })();
+  </script>
+</body>
+</html>
