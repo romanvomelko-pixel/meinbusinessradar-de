@@ -1577,39 +1577,14 @@
   </div>
 
   <script src="api_config.js"></script>
+  <script src="mbr_sensor.js"></script>
   <script>
     const SITE_ID = "meinbusinessradar";
     const apiUrl = (p) => ((window.MBR_API_BASE || "").replace(/\/$/, "")) + p;
-    const SESS_ID = (() => {
-      try {
-        let s = sessionStorage.getItem("mbr_sid");
-        if (!s) {
-          s = "mbr_" + Math.random().toString(36).slice(2, 10);
-          sessionStorage.setItem("mbr_sid", s);
-        }
-        return s;
-      } catch (_) {
-        return "mbr_" + Math.random().toString(36).slice(2, 10);
-      }
-    })();
-    const URL_PARAMS = new URLSearchParams(window.location.search);
-    const SRC_TAG = URL_PARAMS.get("src") || URL_PARAMS.get("utm_source") || "";
-
-    function trackEvent(evType, target) {
-      fetch(apiUrl("/api/event"), {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          site_id: SITE_ID,
-          event: evType,
-          session_id: SESS_ID,
-          src: SRC_TAG,
-          ref: document.referrer || "",
-          target: target || ""
-        })
-      }).catch(() => {});
-    }
-    function trackClick(t) { trackEvent("click", t); }
+    const SESS_ID = window.MBR_SESS_ID || ("mbr_" + Math.random().toString(36).slice(2, 10));
+    const SRC_TAG = window.MBR_SRC_TAG || "";
+    const trackEvent = window.mbrTrackEvent || function () {};
+    const trackClick = window.trackClick || function () {};
     trackEvent("view", "home");
 
     function escapeHtml(s) {
