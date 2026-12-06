@@ -1041,6 +1041,7 @@
       .nav-links.open .btn-nav { margin-top: 12px; text-align: center; }
     }
     .form-row-2col { align-items: end; }
+    .form-row-2col > div { display: flex; flex-direction: column; justify-content: flex-end; }
     body.chat-open .chat-fab { display: none; }
     @media (max-width: 600px) { .nav-inner { gap: 10px; } .btn-nav { padding: 7px 10px; font-size: 0.78rem; } }
     @media (max-width: 430px) { .nav-links:not(.open) .btn-nav { display: none; } }
@@ -1127,19 +1128,19 @@
               <span class="sample-arrow">→</span>
             </a>
 
-            <a class="sample-card-link" href="beispiele/social-youtube-pinterest.html" onclick="trackClick('sample_social')">
+            <a class="sample-card-link" href="beispiele/praxis-aerzte-jameda.html" onclick="trackClick('sample_praxis')">
               <div>
-                <strong>📱 6. Social Media, YouTube, Pinterest &amp; Creator</strong>
-                <span>Such-Keywords, Bio-Brücke &amp; wohin Besucher nach dem Klick abspringen</span>
+                <strong>🏥 3. Praxis, Ärzte, Jameda &amp; Doctolib</strong>
+                <span>Privatpatienten, Selbstzahler, 1★-Schutz &amp; 0 % Zugriff auf Patientendaten</span>
               </div>
               <span class="sample-arrow">→</span>
             </a>
           </div>
 
           <div class="extra-branches">
-            <a class="branch-chip" href="beispiele/praxis-aerzte-jameda.html" onclick="trackClick('sample_praxis')">🏥 3. Praxis, Jameda &amp; Doctolib</a>
             <a class="branch-chip" href="beispiele/hotel-fewo-gastro.html" onclick="trackClick('sample_hotel')">🏨 4. Hotel, FeWo &amp; Booking/Airbnb</a>
             <a class="branch-chip" href="beispiele/autohaus-kfz-immowelt.html" onclick="trackClick('sample_kfz')">🚗 5. Kfz, AutoScout24 &amp; Immowelt</a>
+            <a class="branch-chip" href="beispiele/social-youtube-pinterest.html" onclick="trackClick('sample_social')">📱 6. Social Media, YouTube &amp; Pinterest</a>
             <a class="branch-chip" href="beispiele/bewertung-1stern.html" style="border-color:rgba(251,191,36,0.55);background:rgba(251,191,36,0.12);color:#fde047;" onclick="trackClick('sample_1stern')">🛡️ 7. Unfaire 1★-Bewertung + Meldetext</a>
             <a class="branch-chip" href="beispiele/" style="border-color:rgba(52,211,153,0.45);color:#6ee7b7;" onclick="trackClick('sample_all')">Alle 7 Übersichten&nbsp;→</a>
           </div>
@@ -1547,7 +1548,10 @@
         </div>
 
         <div class="form-row">
-          <label>Welche Schwerpunkte soll unser Radar für Sie scannen? (Mehrfachauswahl möglich)</label>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+            <label style="margin:0;">Welche Schwerpunkte soll unser Radar für Sie scannen?</label>
+            <span style="font-size:0.76rem;"><a href="#" onclick="setAllMods(true);return false;" style="color:#059669;font-weight:700;text-decoration:none;">Alle</a> · <a href="#" onclick="setAllMods(false);return false;" style="color:#64748b;text-decoration:none;">Auswahl leeren</a></span>
+          </div>
           <div class="mods-checks">
             <label><input type="checkbox" name="mbr_mod" value="local_maps" checked /> 📍 1. Google Maps, Apple Karten, Bing &amp; Portale</label>
             <label><input type="checkbox" name="mbr_mod" value="website_ki" checked /> 🌐 2. Website (WP/IONOS/Jimdo) &amp; KI-Suche</label>
@@ -1684,9 +1688,18 @@
       openOrderModal("single_25");
     }
 
+    function setAllMods(flag) {
+      document.querySelectorAll('input[name="mbr_mod"]').forEach(cb => { cb.checked = !!flag; });
+    }
+
     function openOrderModal(planCode) {
       trackClick("open_modal_" + planCode);
       document.getElementById("ordPlan").value = planCode || "single_25";
+      if (SRC_TAG === "ka3") {
+        document.querySelectorAll('input[name="mbr_mod"][value="marketplaces_shops"]').forEach(cb => { cb.checked = true; });
+      } else if (SRC_TAG === "ka7") {
+        document.querySelectorAll('input[name="mbr_mod"][value="pinterest_content"]').forEach(cb => { cb.checked = true; });
+      }
       document.getElementById("ordFeedback").innerHTML = "";
       document.getElementById("orderModal").classList.add("open");
       syncPayUi();
@@ -1694,17 +1707,10 @@
 
 
     function syncPayUi() {
-      const plan = document.getElementById("ordPlan").value;
       const pm = document.getElementById("ordPayMethod");
       const onl = pm.querySelector('option[value="online_card_paypal"]');
-      if (plan === "deep_50") {
-        onl.disabled = true;
-        onl.textContent = "💳 Variante 2: Online-Zahlung (für Tiefen-Radar in Kürze verfügbar)";
-        if (pm.value === "online_card_paypal") pm.value = "girocode_sepa";
-      } else {
-        onl.disabled = false;
-        onl.textContent = "💳 Variante 2: Online-Zahlung (Karte / Lastschrift) + Rechnung";
-      }
+      onl.disabled = false;
+      onl.textContent = "💳 Variante 2: Online-Zahlung (Karte / Lastschrift) + Rechnung";
       const btn = document.getElementById("ordSubmitBtn");
       const note = document.getElementById("ordPayNote");
       if (btn.disabled) return;
@@ -1807,7 +1813,26 @@
           syncPayUi();
         }
       } catch (_) {
-        fb.innerHTML = '<div style="color:#b91c1c;">Übertragungsfehler – bitte senden Sie Ihre Anfrage kurz an <a href="mailto:auftrag@meinbusinessradar.de">auftrag@meinbusinessradar.de</a>.</div>';
+        const fbId = "MBR-MAIL-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+        const subj = encodeURIComponent("Radar-Auftrag " + fbId + " – " + payload.business_name);
+        const bodyTxt = encodeURIComponent(
+          "Auftrag: " + fbId + "\n" +
+          "Tarif: " + payload.plan + " (" + payload.payment_method + ")\n" +
+          "Firma / Projekt: " + payload.business_name + "\n" +
+          "Stadt: " + payload.city + "\n" +
+          "URL / Profil: " + payload.target_url + "\n" +
+          "Rechnungsanschrift: " + payload.billing_address + "\n" +
+          "E-Mail: " + payload.email + " | Tel: " + payload.phone + "\n" +
+          "Module: " + payload.modules.join(", ") + "\n" +
+          "Hinweis: " + payload.notes + "\n" +
+          "Unternehmer (§ 14 BGB) + AGB bestätigt: Ja"
+        );
+        fb.innerHTML =
+          '<div style="background:#fffbeb;border:1.5px solid #fcd34d;color:#78350f;padding:14px;border-radius:12px;">' +
+          '<strong>⚡ Direkt-Übermittlung bereit (' + escapeHtml(fbId) + '):</strong><br/>' +
+          '<span style="font-size:0.84rem;">Unser Bestellserver wird gerade kurz synchronisiert. Alle Ihre Angaben sind bereits fertig eingetragen – mit einem Klick geht Ihr Auftrag direkt an unser Postfach und Sie erhalten umgehend Ihre GiroCode-/Stripe-Rechnung:</span><br/>' +
+          '<a href="mailto:auftrag@meinbusinessradar.de?subject=' + subj + '&amp;body=' + bodyTxt + '" style="display:inline-block;margin-top:9px;background:#059669;color:#fff;text-decoration:none;padding:10px 16px;border-radius:9px;font-weight:700;font-size:0.86rem;">📧 Vorbereitete Bestellung mit 1 Klick absenden →</a>' +
+          '</div>';
         btn.disabled = false;
         syncPayUi();
       }
