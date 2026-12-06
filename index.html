@@ -10,6 +10,10 @@
   <meta property="og:description" content="Passwortfreier Außen-Scan über Nacht (25 €) + optionaler Tiefen-Radar per API-/Lese-Schlüssel auf geschlossenem Server (0 % Cloud-KI). Klare Befunde &amp; Schritt-für-Schritt-Empfehlungen." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://meinbusinessradar.de/" />
+<meta property="og:image" content="https://meinbusinessradar.de/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307101f'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%2310b981' stroke-width='3' opacity='.35'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%2310b981' stroke-width='3' opacity='.7'/%3E%3Cpath d='M32 32 L49 17' stroke='%2334d399' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%2310b981'/%3E%3Ccircle cx='44' cy='21' r='3.5' fill='%23fbbf24'/%3E%3C/svg%3E" />
 
   <script type="application/ld+json">
@@ -1021,6 +1025,23 @@
       .brand-dot::after { width: 7px; height: 7px; }
       .btn-nav { padding: 6px 10px; font-size: 0.75rem; border-radius: 8px; }
     }
+
+    /* === Audit-Fixes 06.12.2026 === */
+    html { scroll-padding-top: 120px; }
+    @media (max-width: 860px) { html { scroll-padding-top: 150px; } }
+    h1, h2, h3 { hyphens: manual; -webkit-hyphens: manual; }
+    .nav-links a { white-space: nowrap; }
+    @media (max-width: 1260px) and (min-width: 861px) { .nav-links { gap: 13px; } .nav-links a { font-size: 0.84rem; } }
+    .nav-burger { display: none; background: transparent; border: 1px solid rgba(255,255,255,0.28); color: #fff; border-radius: 9px; padding: 7px 11px; font-size: 1.05rem; line-height: 1; cursor: pointer; flex-shrink: 0; }
+    @media (max-width: 860px) {
+      .nav-links { margin-left: auto; }
+      .nav-burger { display: inline-flex; }
+      .nav-links.open { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: rgba(7,16,31,0.98); border-bottom: 1px solid rgba(255,255,255,0.12); padding: 6px 18px 16px; box-shadow: 0 16px 30px rgba(0,0,0,0.35); }
+      .nav-links.open a:not(.btn-nav) { display: block; padding: 13px 4px; border-bottom: 1px solid rgba(255,255,255,0.08); font-size: 1rem; }
+      .nav-links.open .btn-nav { margin-top: 12px; text-align: center; }
+    }
+    .form-row-2col { align-items: end; }
+    body.chat-open .chat-fab { display: none; }
   </style>
 </head>
 <body>
@@ -1040,14 +1061,15 @@
         <span class="brand-dot" aria-hidden="true"></span>
         <span>MeinBusiness<em>Radar</em>.de</span>
       </a>
-      <nav class="nav-links">
+      <nav class="nav-links" id="navLinks">
         <a href="#einsatzbereiche">7 Außen-Module</a>
-        <a href="#beispiele">Befund → Empfehlung</a>
+        <a href="#beispiele">Befund&nbsp;→ Empfehlung</a>
         <a href="#tiefenradar">Außen- vs. Tiefen-Radar</a>
         <a href="#preise">Preise (25 €)</a>
-        <a href="beispiele/">Alle 6 Muster-Berichte</a>
+        <a href="beispiele/">Alle 7 Muster-Berichte</a>
         <a href="#start" class="btn-nav" onclick="openOrderModal('single_25'); return false;">Radar starten</a>
       </nav>
+      <button class="nav-burger" type="button" aria-label="Menü öffnen" aria-expanded="false" onclick="toggleNav(this)">☰</button>
     </div>
   </header>
 
@@ -1058,22 +1080,22 @@
         <div>
           <div class="pill-kicker">
             <span class="pulse"></span>
-            Für lokale Betriebe, Praxen, Hotels/FeWo, Kfz, Online-Shops &amp; Creator in DE · AT · CH
+            Für lokale Betriebe, Praxen, Hotels/FeWo, Kfz, Online-Shops &amp; Creator in DE&nbsp;·&nbsp;AT&nbsp;·&nbsp;CH
           </div>
           <h1>Unser Radar findet über Nacht, was Ihr Geschäft bremst – <span>und liefert klare Befunde &amp; Empfehlungen.</span></h1>
           <p class="hero-lead">
-            Ob Google Maps, Apple Karten, Bing/Copilot, ChatGPT &amp; Google KI, Websites (WordPress, IONOS, STRATO, Jimdo, Wix), Shops (Shopify, Shopware, WooCommerce, Amazon, Etsy, eBay, Kaufland) oder Portale (Kleinanzeigen, Jameda, Doctolib, Booking, Airbnb, AutoScout24): Wir scannen und zeigen schwarz auf weiß, was Sie bisher übersehen haben.
+            Google Maps, Website, Online-Shop oder Portal: Wir prüfen über Nacht von außen, was Sie Kunden kostet – und liefern bis 08:00&nbsp;Uhr klare Befunde &amp; Empfehlungen. Ohne Passwörter, ohne Abo.
           </p>
+          <div class="hero-ctas">
+            <button class="btn-primary" onclick="openOrderModal('single_25')">🌙 Nacht-Durchlauf für 25 € buchen</button>
+            <a class="btn-ghost" href="beispiele/" onclick="trackClick('muster_bericht_hero')">📄 Alle 7 Branchen-Beispiele ansehen</a>
+          </div>
           <ul class="hero-checks">
             <li><span class="chk">✓</span><div><b>Außen-Radar (25 €) – 100 % ohne Schlüssel &amp; ohne Passwörter:</b> Wir scannen von außen alle öffentlich messbaren Signale, Bewertungen und Mitbewerber – null Risiko für Ihre Konten.</div></li>
             <li><span class="chk">✓</span><div><b>Tiefen-Radar (50 €/Woche) – per API-/Lese-Schlüssel (0 % Cloud-KI):</b> Geben Sie uns Lese-Zugänge/API-Schlüssel frei, wertet unser geschlossener eigener Server Ihre internen Klicktrichter, Warenkörbe und Suchanfragen aus (ohne Schlüssel bleibt es beim Außen-Radar).</div></li>
             <li><span class="chk">✓</span><div><b>Klare Informationen &amp; Schritt-für-Schritt-Empfehlungen:</b> Sie erhalten konkrete Befunde und unsere Empfehlungen zur 0-€-Selbstlösung (individuelle Hilfe bei der Umsetzung besprechen wir auf Wunsch separat persönlich).</div></li>
-            <li><span class="chk">✓</span><div><b>Heute bis 20:30 Uhr starten → morgen ab 08:00 Uhr im Postfach:</b> Regulärer Nacht-Durchlauf für 25 € einmalig ohne Express-Aufpreis – oder laufender Wochen-Radar (monatlich kündbar).</div></li>
+            <li><span class="chk">✓</span><div><b>Heute bis 20:30 Uhr starten&nbsp;→ morgen ab 08:00 Uhr im Postfach:</b> Regulärer Nacht-Durchlauf für 25 € einmalig ohne Express-Aufpreis – oder laufender Wochen-Radar (monatlich kündbar).</div></li>
           </ul>
-          <div class="hero-ctas">
-            <button class="btn-primary" onclick="openOrderModal('single_25')">🌙 Nacht-Durchlauf für 25 € buchen</button>
-            <a class="btn-ghost" href="beispiele/" onclick="trackClick('muster_bericht_hero')">📄 Alle 6 Branchen-Beispiele ansehen</a>
-          </div>
         </div>
 
         <!-- LIVE INDUSTRY SAMPLE REPORTS & DIRECT START -->
@@ -1105,7 +1127,7 @@
 
             <a class="sample-card-link" href="beispiele/social-youtube-pinterest.html" onclick="trackClick('sample_social')">
               <div>
-                <strong>📱 3. Social Media, YouTube, Pinterest &amp; Creator</strong>
+                <strong>📱 6. Social Media, YouTube, Pinterest &amp; Creator</strong>
                 <span>Such-Keywords, Bio-Brücke &amp; wohin Besucher nach dem Klick abspringen</span>
               </div>
               <span class="sample-arrow">→</span>
@@ -1113,15 +1135,15 @@
           </div>
 
           <div class="extra-branches">
-            <a class="branch-chip" href="beispiele/praxis-aerzte-jameda.html" onclick="trackClick('sample_praxis')">🏥 4. Praxis, Jameda &amp; Doctolib</a>
-            <a class="branch-chip" href="beispiele/hotel-fewo-gastro.html" onclick="trackClick('sample_hotel')">🏨 5. Hotel, FeWo &amp; Booking/Airbnb</a>
-            <a class="branch-chip" href="beispiele/autohaus-kfz-immowelt.html" onclick="trackClick('sample_kfz')">🚗 6. Kfz, AutoScout24 &amp; Immowelt</a>
+            <a class="branch-chip" href="beispiele/praxis-aerzte-jameda.html" onclick="trackClick('sample_praxis')">🏥 3. Praxis, Jameda &amp; Doctolib</a>
+            <a class="branch-chip" href="beispiele/hotel-fewo-gastro.html" onclick="trackClick('sample_hotel')">🏨 4. Hotel, FeWo &amp; Booking/Airbnb</a>
+            <a class="branch-chip" href="beispiele/autohaus-kfz-immowelt.html" onclick="trackClick('sample_kfz')">🚗 5. Kfz, AutoScout24 &amp; Immowelt</a>
             <a class="branch-chip" href="beispiele/bewertung-1stern.html" style="border-color:rgba(251,191,36,0.55);background:rgba(251,191,36,0.12);color:#fde047;" onclick="trackClick('sample_1stern')">🛡️ 7. Unfaire 1★-Bewertung + Meldetext</a>
-            <a class="branch-chip" href="beispiele/" style="border-color:rgba(52,211,153,0.45);color:#6ee7b7;" onclick="trackClick('sample_all')">Alle 7 Übersichten →</a>
+            <a class="branch-chip" href="beispiele/" style="border-color:rgba(52,211,153,0.45);color:#6ee7b7;" onclick="trackClick('sample_all')">Alle 7 Übersichten&nbsp;→</a>
           </div>
 
-          <button type="button" class="scan-btn" onclick="openOrderModal('single_25')">🌙 Eigenen Nacht-Durchlauf für 25 € starten →</button>
-          <div class="scan-note">Zahlung bis 20:30 Uhr → Ihr fertiger Bericht liegt morgen ab 08:00 Uhr im Postfach · 0 Passwörter im Außen-Radar</div>
+          <button type="button" class="scan-btn" onclick="openOrderModal('single_25')">🌙 Eigenen Nacht-Durchlauf für 25 € starten&nbsp;→</button>
+          <div class="scan-note">Zahlung bis 20:30 Uhr&nbsp;→ Ihr fertiger Bericht liegt morgen ab 08:00 Uhr im Postfach · 0 Passwörter im Außen-Radar</div>
         </div>
       </div>
     </section>
@@ -1214,7 +1236,7 @@
       <div class="container">
         <div class="sec-head">
           <span class="sec-eyebrow">Befund + Unsere Empfehlung</span>
-          <h2>Drei kurze Blitz-Einblicke – alle 6 ausführlichen Branchen-Berichte auf eigenen Seiten</h2>
+          <h2>Drei kurze Blitz-Einblicke – alle 7 ausführlichen Branchen-Berichte auf eigenen Seiten</h2>
           <p>Wir liefern keine unverständlichen Rohdaten, sondern zeigen Ihnen klar, was wir gefunden haben und wie wir es lösen würden – damit Sie selbst frei entscheiden können.</p>
         </div>
 
@@ -1239,7 +1261,7 @@
             <div class="cure-problem">❌ Befund (Praxis, FeWo &amp; Kfz): Hohe Portal-Provisionen auf Booking / AutoScout24 oder lückenhafte Sichtbarkeit auf Jameda &amp; Doctolib.</div>
             <div class="cure-answer">
               <strong>✅ Unsere Information &amp; Empfehlung:</strong> Außen-Vergleich Ihres Portal-Profils gegen lokale Top-Anbieter + Messung direkter Buchungen auf Ihrer eigenen Website.<br />
-              <a href="beispiele/" style="display:inline-block;margin-top:8px;color:#047857;font-weight:800;text-decoration:none;">→ Alle 6 Branchen-Musterberichte vergleichen</a>
+              <a href="beispiele/" style="display:inline-block;margin-top:8px;color:#047857;font-weight:800;text-decoration:none;">→ Alle 7 Branchen-Musterberichte vergleichen</a>
             </div>
           </div>
         </div>
@@ -1368,13 +1390,13 @@
               <div class="price-vat">zzgl. 19 % gesetzl. MwSt. (29,75 € brutto) · Kein Abo!</div>
               <ul class="price-list">
                 <li><strong>1× tiefer Außen-Scan</strong> aller gewählten öffentlichen Plattformen &amp; Bereiche</li>
-                <li><strong>Morgen-Zustellung inklusive:</strong> Zahlung bis 20:30 Uhr → Bericht morgen ab 08:00 Uhr (0 € Aufpreis)</li>
+                <li><strong>Morgen-Zustellung inklusive:</strong> Zahlung bis 20:30 Uhr&nbsp;→ Bericht morgen ab 08:00 Uhr (0 € Aufpreis)</li>
                 <li>Abgleich gegen Ihre Mitbewerber + Karten-, KI-, Shop- &amp; 1★-Bewertungs-Check</li>
                 <li>Klare Übersicht aller Befunde + unsere Schritt-für-Schritt-Empfehlungen &amp; Textvorlagen</li>
                 <li>100 % ohne Passwörter und ohne Kontozugang</li>
               </ul>
             </div>
-            <button class="btn-primary" style="width:100%;justify-content:center;background:#0f172a;" onclick="openOrderModal('single_25')">Einmaligen Nacht-Scan (25 €) buchen →</button>
+            <button class="btn-primary" style="width:100%;justify-content:center;background:#0f172a;" onclick="openOrderModal('single_25')">Einmaligen Nacht-Scan (25 €) buchen&nbsp;→</button>
           </div>
 
           <!-- Tier 2: Weekly External Subscription -->
@@ -1393,7 +1415,7 @@
                 <li>Jederzeit kündbar zum Monatsende oder auf Tiefen-Radar erweiterbar</li>
               </ul>
             </div>
-            <button class="btn-primary" style="width:100%;justify-content:center;" onclick="openOrderModal('weekly_25')">Wochen-Außenradar (25 €/Woche) starten →</button>
+            <button class="btn-primary" style="width:100%;justify-content:center;" onclick="openOrderModal('weekly_25')">Wochen-Außenradar (25 €/Woche) starten&nbsp;→</button>
           </div>
 
           <!-- Tier 3: Deep Radar with Keys -->
@@ -1411,7 +1433,7 @@
                 <li>Konkrete Wochen-Empfehlungen auf Basis echter interner Zahlen</li>
               </ul>
             </div>
-            <button class="btn-primary" style="width:100%;justify-content:center;background:#0f172a;" onclick="openOrderModal('deep_50')">Tiefen-Radar (50 €/Woche) buchen →</button>
+            <button class="btn-primary" style="width:100%;justify-content:center;background:#0f172a;" onclick="openOrderModal('deep_50')">Tiefen-Radar (50 €/Woche) buchen&nbsp;→</button>
           </div>
         </div>
       </div>
@@ -1457,9 +1479,10 @@
           Auftrags-Postfach: <a href="mailto:auftrag@meinbusinessradar.de" style="color:#34d399;text-decoration:none;">auftrag@meinbusinessradar.de</a>
         </div>
         <div class="footer-links">
-          <a href="beispiele/">Alle 6 Muster-Berichte</a>
+          <a href="beispiele/">Alle 7 Muster-Berichte</a>
           <a href="impressum.html">Impressum</a>
-          <a href="datenschutz.html">Datenschutz (0 Cookies)</a>
+          <a href="datenschutz.html">Datenschutz</a>
+          <a href="agb.html">AGB</a>
         </div>
       </div>
       <p style="margin:20px 0 0;font-size:0.8rem;color:#64748b;">
@@ -1474,7 +1497,7 @@
       <div class="modal-top">
         <div>
           <h3 id="modalTitle">Business-Radar starten</h3>
-          <div style="font-size:0.83rem;color:#059669;font-weight:700;">🔒 Außen-Radar ohne Passwort · Zahlung bis 20:30 → Bericht morgen ab 08:00</div>
+          <div style="font-size:0.83rem;color:#059669;font-weight:700;">🔒 Außen-Radar ohne Passwort · Zahlung bis 20:30&nbsp;→ Bericht morgen ab 08:00</div>
         </div>
         <button class="close-x" onclick="closeOrderModal()" aria-label="Schließen">✕</button>
       </div>
@@ -1482,7 +1505,7 @@
       <form id="orderForm" onsubmit="submitMbrOrder(event)">
         <div class="form-row">
           <label for="ordPlan">Gewählter Radar-Tarif</label>
-          <select id="ordPlan">
+          <select id="ordPlan" onchange="syncPayUi()">
             <option value="single_25">Einmaliger Nacht-Durchlauf (Außen-Radar ohne Passwort) – 25,00 € zzgl. 19 % MwSt. (kein Abo)</option>
             <option value="weekly_25">Laufender Wochen-Radar (Außen-Radar ohne Passwort) – 25 € / Woche (100 €/Mo. zzgl. MwSt., mtl. kündbar)</option>
             <option value="deep_50">Laufender Tiefen-Radar (mit API-/Lese-Schlüsseln · 0 % Cloud-KI · nur unterstützte Systeme) – 50 € / Woche (200 €/Mo. zzgl. MwSt., mtl. kündbar)</option>
@@ -1490,7 +1513,7 @@
         </div>
 
         <div class="form-row">
-          <label for="ordBusiness">Firmenname, Praxis-, Shop- oder Projektname *</label>
+          <label for="ordBusiness">Firmenname, Praxis-, Shop- oder Projektname&nbsp;*</label>
           <input id="ordBusiness" type="text" placeholder="z. B. Meisterbetrieb Weber GmbH / NaturWerk Shop" required />
         </div>
 
@@ -1512,7 +1535,7 @@
 
         <div class="form-row form-row-2col">
           <div>
-            <label for="ordEmail">E-Mail für Ihren Bericht &amp; Rechnung *</label>
+            <label for="ordEmail">E-Mail für Ihren Bericht &amp; Rechnung&nbsp;*</label>
             <input id="ordEmail" type="email" placeholder="ihre@firma.de" required />
           </div>
           <div>
@@ -1536,7 +1559,7 @@
 
         <div class="form-row">
           <label for="ordPayMethod">Gewünschte Zahlungsart (freie Auswahl – beides inkl. ordentlicher 19-%-MwSt.-Rechnung)</label>
-          <select id="ordPayMethod">
+          <select id="ordPayMethod" onchange="syncPayUi()">
             <option value="girocode_sepa">🏦 Variante 1: Rechnung + Bank-GiroCode (SEPA-Echtzeitüberweisung in 10 Sek. · 0 € Gebühr)</option>
             <option value="online_card_paypal">💳 Variante 2: Online-Zahlung (Karte / Lastschrift) + Rechnung</option>
           </select>
@@ -1550,12 +1573,12 @@
         <div class="form-row" style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px 12px;">
           <label style="display:flex;align-items:flex-start;gap:9px;margin:0;font-size:0.8rem;font-weight:600;color:#1e293b;cursor:pointer;">
             <input id="ordB2b" type="checkbox" required style="width:auto;margin-top:3px;" />
-            <span>Ich bestelle als Unternehmer, Gewerbetreibender, Händler, Freiberufler oder Selbstständiger (§ 14 BGB) zu den angegebenen Netto-Konditionen zzgl. 19 % gesetzl. MwSt. und wünsche den Start des Radars nach Zahlungseingang. *</span>
+            <span>Ich bestelle als Unternehmer, Gewerbetreibender, Händler, Freiberufler oder Selbstständiger (§ 14 BGB) zu den angegebenen Netto-Konditionen zzgl. 19 % gesetzl. MwSt. und wünsche den Start des Radars nach Zahlungseingang. Es gelten unsere <a href="agb.html" target="_blank" rel="noopener">AGB</a>.&nbsp;*</span>
           </label>
         </div>
 
-        <button id="ordSubmitBtn" type="submit" class="btn-primary" style="width:100%;justify-content:center;">Jetzt verbindlich buchen &amp; GiroCode-Rechnung anzeigen →</button>
-        <div style="margin-top:6px;text-align:center;font-size:0.77rem;color:#64748b;">⚡ Sofort nach dem Klick: Ordentliche Rechnung + Bank-GiroCode für 10-Sek.-Echtzeitüberweisung (0 € Gebühr).</div>
+        <button id="ordSubmitBtn" type="submit" class="btn-primary" style="width:100%;justify-content:center;">Jetzt verbindlich buchen &amp; GiroCode-Rechnung anzeigen&nbsp;→</button>
+        <div id="ordPayNote" style="margin-top:6px;text-align:center;font-size:0.77rem;color:#64748b;">⚡ Sofort nach dem Klick: Ordentliche Rechnung + Bank-GiroCode für 10-Sek.-Echtzeitüberweisung (0 € Gebühr).</div>
         <div id="ordFeedback" style="margin-top:12px;font-size:0.88rem;"></div>
       </form>
     </div>
@@ -1664,7 +1687,44 @@
       document.getElementById("ordPlan").value = planCode || "single_25";
       document.getElementById("ordFeedback").innerHTML = "";
       document.getElementById("orderModal").classList.add("open");
+      syncPayUi();
     }
+
+
+    function syncPayUi() {
+      const plan = document.getElementById("ordPlan").value;
+      const pm = document.getElementById("ordPayMethod");
+      const onl = pm.querySelector('option[value="online_card_paypal"]');
+      if (plan === "deep_50") {
+        onl.disabled = true;
+        onl.textContent = "💳 Variante 2: Online-Zahlung (für Tiefen-Radar in Kürze verfügbar)";
+        if (pm.value === "online_card_paypal") pm.value = "girocode_sepa";
+      } else {
+        onl.disabled = false;
+        onl.textContent = "💳 Variante 2: Online-Zahlung (Karte / Lastschrift) + Rechnung";
+      }
+      const btn = document.getElementById("ordSubmitBtn");
+      const note = document.getElementById("ordPayNote");
+      if (btn.disabled) return;
+      if (pm.value === "online_card_paypal") {
+        btn.textContent = "Jetzt verbindlich buchen & Online-Zahlung öffnen →";
+        if (note) note.textContent = "⚡ Nach dem Klick: ordentliche Rechnung + sicherer Zahlungslink (Karte / Lastschrift über Stripe).";
+      } else {
+        btn.textContent = "Jetzt verbindlich buchen & GiroCode-Rechnung anzeigen →";
+        if (note) note.textContent = "⚡ Sofort nach dem Klick: ordentliche Rechnung + Bank-GiroCode für 10-Sek.-Echtzeitüberweisung (0 € Gebühr).";
+      }
+    }
+
+    function toggleNav(b) {
+      const n = document.getElementById("navLinks");
+      const open = n.classList.toggle("open");
+      b.setAttribute("aria-expanded", open ? "true" : "false");
+      b.textContent = open ? "✕" : "☰";
+    }
+    document.querySelectorAll("#navLinks a").forEach(a => a.addEventListener("click", () => {
+      const n = document.getElementById("navLinks");
+      if (n.classList.contains("open")) { const b = document.querySelector(".nav-burger"); toggleNav(b); }
+    }));
 
     function closeOrderModal() {
       document.getElementById("orderModal").classList.remove("open");
@@ -1742,12 +1802,12 @@
         } else {
           fb.innerHTML = '<div style="color:#b91c1c;font-weight:600;">' + escapeHtml(data.error || "Bitte prüfen Sie Ihre Eingaben.") + '</div>';
           btn.disabled = false;
-          btn.textContent = "Jetzt verbindlich buchen & GiroCode-Rechnung anzeigen →";
+          syncPayUi();
         }
       } catch (_) {
         fb.innerHTML = '<div style="color:#b91c1c;">Übertragungsfehler – bitte senden Sie Ihre Anfrage kurz an <a href="mailto:auftrag@meinbusinessradar.de">auftrag@meinbusinessradar.de</a>.</div>';
         btn.disabled = false;
-        btn.textContent = "Jetzt verbindlich buchen & GiroCode-Rechnung anzeigen →";
+        syncPayUi();
       }
     }
 
@@ -1755,6 +1815,7 @@
     function toggleChat() {
       const p = document.getElementById("chatPanel");
       p.classList.toggle("open");
+      document.body.classList.toggle("chat-open", p.classList.contains("open"));
       if (p.classList.contains("open")) trackClick("open_chat");
     }
 
