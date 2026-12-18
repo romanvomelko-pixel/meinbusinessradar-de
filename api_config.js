@@ -1,1 +1,1 @@
-window.MBR_API_BASE = "https://nurses-tobago-editions-twiki.trycloudflare.com";
+window.MBR_API_BASE = "https://acids-retailers-legend-terminal.trycloudflare.com";
