@@ -52,29 +52,8 @@
     });
   }
 
-  function apiUrl(p) {
-    return String(window.MBR_API_BASE || "").replace(/\/$/, "") + p;
-  }
-
-  function sendEvent(evType, target) {
-    var base = String(window.MBR_API_BASE || "").trim();
-    if (!base) return;
-    var payload = JSON.stringify({
-      site_id: SITE_ID,
-      event: evType,
-      session_id: sessId,
-      src: srcTag,
-      ref: document.referrer || "",
-      target: target || "",
-      owner: isOwner
-    });
-    fetch(apiUrl("/api/event"), {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: payload,
-      keepalive: true
-    }).catch(function () {});
-  }
+  // Zählung übernimmt statistik.js; die Funktion bleibt für Formular und Chat bestehen.
+  function sendEvent() {}
 
   window.mbrTrackEvent = sendEvent;
   window.trackEvent = sendEvent;
