@@ -1,23 +1,12 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex, follow" />
-  <title>Weiterleitung zu den Muster-Berichten | MeinBusinessRadar.de</title>
-  <script>
-    (function () {
-      const h = (location.hash || "").toLowerCase();
-      let dest = "../../../beispiele/";
-      if (h.includes("lokal")) dest = "../../../beispiele/handwerk-lokal.html";
-      else if (h.includes("shop")) dest = "../../../beispiele/onlineshop-amazon-etsy.html";
-      else if (h.includes("social")) dest = "../../../beispiele/social-youtube-pinterest.html";
-      location.replace(dest);
-    })();
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weiter zu meinbusinessradar.de</title>
+<link rel="canonical" href="https://meinbusinessradar.de/">
+<script>location.replace("/"+location.search)</script>
+<meta http-equiv="refresh" content="0; url=/">
 </head>
-<body style="font-family:sans-serif;padding:24px;">
-  <a href="../../../beispiele/">Zu allen 6 Branchen-Musterberichten →</a>
-<script defer src="/statistik.js"></script>
-</body>
+<body><p><a href="/">Weiter zur Startseite von meinbusinessradar.de</a></p></body>
 </html>
